@@ -1,0 +1,36 @@
+{
+  "name": "sightline-og",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A 1 MB model that reads a page title and designs its Open Graph image, in the browser, in Node.js or in Python.",
+  "license": "MIT",
+  "author": "Zubair Hussain (https://zubairhussain.xyz)",
+  "homepage": "https://zubair-hussain.github.io/sightline-og/",
+  "repository": { "type": "git", "url": "git+https://github.com/Zubair-hussain/sightline-og.git" },
+  "keywords": ["open-graph", "og-image", "og-image-generator", "social-preview", "link-preview", "twitter-card", "seo"],
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "prepare": "tsx scripts/weights.ts",
+    "make": "tsx src/cli.ts",
+    "build": "tsx build.ts pages",
+    "build:space": "tsx build.ts space",
+    "cards": "tsx scripts/cards.ts",
+    "examples": "tsx scripts/examples.ts",
+    "serve": "tsx serve.ts",
+    "check": "tsc --noEmit",
+    "test": "node --import tsx --test \"test/*.test.ts\""
+  },
+  "dependencies": {
+    "@resvg/resvg-wasm": "^2.6.2",
+    "harfbuzzjs": "^0.4.15",
+    "tsx": "^4.23.18"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "marked": "^18.4.5",
+    "sharp": "^0.35.6",
+    "typescript": "^7.1.2"
+  }
+}
