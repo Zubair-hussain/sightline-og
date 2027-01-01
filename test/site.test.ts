@@ -35,3 +35,7 @@ test('the sitemap lists every page and robots.txt points to it', () => {
   assert.equal(map.match(/<image:loc>/g)?.length, 12); assert.match(readFileSync(path.join(dist, 'robots.txt'), 'utf8'), /Allow: \/\n\nSitemap: https:\/\/zubair-hussain\.github\.io\/sightline-og\/sitemap\.xml/);
   assert.match(readFileSync(path.join(dist, '404.html'), 'utf8'), /noindex/);
 });
+test('the Hugging Face copy only links to files it has', () => {
+  execFileSync(process.execPath, ['--import', 'tsx', 'build.ts', 'space'], { cwd: root, stdio: 'pipe' }); const space = path.join(root, 'dist-space');
+  for (const [, ref] of readFileSync(path.join(space, 'index.html'), 'utf8').matchAll(/(?:href|src|srcset)="(?!https?:|#|data:)([^"#]*)"/g)) assert.ok(existsSync(path.join(space, ref!)), ref);
+});
