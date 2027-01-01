@@ -1,0 +1,64 @@
+{
+ "teacher": "Qwen/Qwen3-Embedding-0.6B",
+ "training_titles": 392000,
+ "colour_examples": 79999,
+ "hand_written_test_titles": 160,
+ "teacher_hand_topic_accuracy": 0.9,
+ "chance": 0.05,
+ "chosen": {
+  "buckets": 32768,
+  "dim": 32,
+  "parameters": 1054848,
+  "agrees_with_teacher": 0.6068258532316539,
+  "mood_agrees_with_teacher": 0.5898237279659958,
+  "hand_topic_accuracy": 0.79375,
+  "hand_topic_top3": 0.90625,
+  "false_colour_rate": 0.01262657716870308,
+  "unseen_colour_names_found": 0.7553191489361702,
+  "unseen_colour_error": 0.16039031467634624,
+  "unseen_colour_error_if_always_average": 0.22766741160794426
+ },
+ "chosen_after_int8_hand_topic_accuracy": 0.79375,
+ "all_sizes": [
+  {
+   "buckets": 8192,
+   "dim": 32,
+   "parameters": 268416,
+   "agrees_with_teacher": 0.5606950868858608,
+   "mood_agrees_with_teacher": 0.5244405550693837,
+   "hand_topic_accuracy": 0.71875,
+   "hand_topic_top3": 0.84375,
+   "false_colour_rate": 0.011501437053084373,
+   "unseen_colour_names_found": 0.7446808510638298,
+   "unseen_colour_error": 0.14544661790127192,
+   "unseen_colour_error_if_always_average": 0.22766741160794426
+  },
+  {
+   "buckets": 16384,
+   "dim": 32,
+   "parameters": 530560,
+   "agrees_with_teacher": 0.5899487435929491,
+   "mood_agrees_with_teacher": 0.5544443055381922,
+   "hand_topic_accuracy": 0.75,
+   "hand_topic_top3": 0.9,
+   "false_colour_rate": 0.01487685926258564,
+   "unseen_colour_names_found": 0.7446808510638298,
+   "unseen_colour_error": 0.14986501198073174,
+   "unseen_colour_error_if_always_average": 0.22766741160794426
+  },
+  {
+   "buckets": 32768,
+   "dim": 32,
+   "parameters": 1054848,
+   "agrees_with_teacher": 0.6068258532316539,
+   "mood_agrees_with_teacher": 0.5898237279659958,
+   "hand_topic_accuracy": 0.79375,
+   "hand_topic_top3": 0.90625,
+   "false_colour_rate": 0.01262657716870308,
+   "unseen_colour_names_found": 0.7553191489361702,
+   "unseen_colour_error": 0.16039031467634624,
+   "unseen_colour_error_if_always_average": 0.22766741160794426
+  }
+ ],
+ "device": "cuda"
+}
