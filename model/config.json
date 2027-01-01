@@ -1,0 +1,108 @@
+{
+ "name": "sightline-og",
+ "version": "1.0.0",
+ "topics": [
+  "software",
+  "ai",
+  "finance",
+  "health",
+  "food",
+  "travel",
+  "sport",
+  "education",
+  "fashion",
+  "music",
+  "photo",
+  "gaming",
+  "nature",
+  "science",
+  "home",
+  "business",
+  "security",
+  "cars",
+  "pets",
+  "shopping"
+ ],
+ "moods": [
+  "calm",
+  "bold",
+  "premium",
+  "playful",
+  "serious",
+  "futuristic",
+  "warm",
+  "natural"
+ ],
+ "buckets": 32768,
+ "dim": 32,
+ "tensors": {
+  "emb.weight": {
+   "shape": [
+    32768,
+    32
+   ],
+   "scale": 0.03251973167061806,
+   "offset": 0
+  },
+  "hid.weight": {
+   "shape": [
+    96,
+    32
+   ],
+   "scale": 0.023195577785372734,
+   "offset": 1048576
+  },
+  "hid.bias": {
+   "shape": [
+    96
+   ],
+   "scale": 0.005229112692177296,
+   "offset": 1051648
+  },
+  "top.weight": {
+   "shape": [
+    20,
+    96
+   ],
+   "scale": 0.033405520021915436,
+   "offset": 1051744
+  },
+  "top.bias": {
+   "shape": [
+    20
+   ],
+   "scale": 0.0029090512543916702,
+   "offset": 1053664
+  },
+  "mood.weight": {
+   "shape": [
+    8,
+    96
+   ],
+   "scale": 0.016929715871810913,
+   "offset": 1053684
+  },
+  "mood.bias": {
+   "shape": [
+    8
+   ],
+   "scale": 0.002397550968453288,
+   "offset": 1054452
+  },
+  "col.weight": {
+   "shape": [
+    4,
+    96
+   ],
+   "scale": 0.06067564710974693,
+   "offset": 1054460
+  },
+  "col.bias": {
+   "shape": [
+    4
+   ],
+   "scale": 0.0008676405414007604,
+   "offset": 1054844
+  }
+ }
+}
