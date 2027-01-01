@@ -1,0 +1,110 @@
+[
+ {
+  "file": "travel-guide-og-image",
+  "title": "48 hours in Lisbon",
+  "prompt": "",
+  "topic": "travel",
+  "chosen": "picked by the model",
+  "mood": "natural",
+  "alt": "48 hours in Lisbon. What to see first, and where to eat (hello.com)"
+ },
+ {
+  "file": "recipe-og-image",
+  "title": "Sourdough starter for complete beginners",
+  "prompt": "",
+  "topic": "food",
+  "chosen": "picked by the model",
+  "mood": "natural",
+  "alt": "Sourdough starter for complete beginners. Flour, water and seven days (hello.com)"
+ },
+ {
+  "file": "software-release-og-image",
+  "title": "Version 4 is here: faster builds, smaller bundles",
+  "prompt": "futuristic, dark blue",
+  "topic": "software",
+  "chosen": "picked by the model",
+  "mood": "futuristic",
+  "alt": "Version 4 is here: faster builds, smaller bundles. Everything that changed (hello.com)"
+ },
+ {
+  "file": "personal-finance-og-image",
+  "title": "How to save your first 1,000",
+  "prompt": "",
+  "topic": "finance",
+  "chosen": "picked by the model",
+  "mood": "calm",
+  "alt": "How to save your first 1,000. A plan for a small salary (hello.com)"
+ },
+ {
+  "file": "security-og-image",
+  "title": "Two-factor login, explained in five minutes",
+  "prompt": "serious, dark",
+  "topic": "security",
+  "chosen": "chosen by hand",
+  "mood": "serious",
+  "alt": "Two-factor login, explained in five minutes (hello.com)"
+ },
+ {
+  "file": "running-og-image",
+  "title": "Your first 10K: an eight-week running plan",
+  "prompt": "bold, orange",
+  "topic": "sport",
+  "chosen": "picked by the model",
+  "mood": "bold",
+  "alt": "Your first 10K: an eight-week running plan. Three runs a week (hello.com)"
+ },
+ {
+  "file": "online-course-og-image",
+  "title": "Learn statistics without the headache",
+  "prompt": "",
+  "topic": "education",
+  "chosen": "picked by the model",
+  "mood": "calm",
+  "alt": "Learn statistics without the headache. Free course, 12 lessons (hello.com)"
+ },
+ {
+  "file": "dog-care-og-image",
+  "title": "How to trim a nervous dog's nails",
+  "prompt": "playful",
+  "topic": "pets",
+  "chosen": "picked by the model",
+  "mood": "playful",
+  "alt": "How to trim a nervous dog's nails. Slowly, and with treats (hello.com)"
+ },
+ {
+  "file": "house-plants-og-image",
+  "title": "Seven house plants that survive low light",
+  "prompt": "calm, forest green",
+  "topic": "nature",
+  "chosen": "picked by the model",
+  "mood": "natural",
+  "alt": "Seven house plants that survive low light (hello.com)"
+ },
+ {
+  "file": "podcast-og-image",
+  "title": "The songs that changed a decade",
+  "prompt": "premium, purple",
+  "topic": "music",
+  "chosen": "picked by the model",
+  "mood": "premium",
+  "alt": "The songs that changed a decade. Episode 12 (hello.com)"
+ },
+ {
+  "file": "arabic-og-image",
+  "title": "كيف تكتب عنوانًا يقرأه الناس",
+  "prompt": "warm",
+  "topic": "education",
+  "chosen": "chosen by hand",
+  "mood": "warm",
+  "alt": "كيف تكتب عنوانًا يقرأه الناس (hello.com)"
+ },
+ {
+  "file": "hindi-og-image",
+  "title": "घर पर बनाएं ताज़ी रोटी",
+  "prompt": "warm, terracotta",
+  "topic": "food",
+  "chosen": "chosen by hand",
+  "mood": "warm",
+  "alt": "घर पर बनाएं ताज़ी रोटी (hello.com)"
+ }
+]
