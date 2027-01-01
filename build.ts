@@ -25,7 +25,7 @@ interface Page { slug: string; title: string; description: string; sources: stri
 function shell(p: Page): string {
   const url = `${SITE}${p.slug}`, root = space ? './' : p.slug ? '../' : './';
   const nav = space ? '' : `<nav aria-label="Main">${MENU.map(([slug, name]) => `<a href="${root}${slug}"${slug === p.slug ? ' aria-current="page"' : ''}>${name}</a>`).join('')}<a href="${REPO}">Code</a></nav>`;
-  const local = (html: string) => html.replace(/(href|src|srcset)="(?!https?:|#|\.|data:|mailto:)([^"]*)"/g, (_, a: string, b: string) => `${a}="${root}${b}"`);
+  const local = (html: string) => html.replace(/(href|src|srcset)="(?!https?:|#|\.|data:|mailto:)([^"]*)"/g, (_, a: string, b: string) => `${a}="${space && b.endsWith('/') ? SITE : root}${b}"`);
   return `<!doctype html>
 <html lang="en">
 <head>
