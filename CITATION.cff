@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: If you use Sightline OG, please cite it.
+title: "Sightline OG: a 1 MB model that designs Open Graph images"
+type: software
+authors:
+  - family-names: Hussain
+    given-names: Zubair
+    website: https://zubairhussain.xyz
+version: 1.0.0
+date-released: 2027-01-01
+license: MIT
+url: https://zubair-hussain.github.io/sightline-og/
+repository-code: https://github.com/Zubair-hussain/sightline-og
+keywords: [open graph, og image, og image generator, link preview, social preview, seo, text classification]
