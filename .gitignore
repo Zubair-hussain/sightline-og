@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-space/
+dist-cards/
+src/og/weights.ts
+__pycache__/
+.pytest_cache/
+/*.png
+/*.svg
