@@ -1,0 +1,23 @@
+<section class="hero">
+  <picture><source media="(max-width: 700px)" srcset="open-graph-banner-small.webp" width="900" height="280"><img src="open-graph-banner.webp" width="1800" height="560" fetchpriority="high" alt="A painted hand, from Michelangelo's Creation of Adam, reaches out and touches a mouse pointer"></picture>
+  <div><h1>Free OG image generator</h1><p>Type a title. Get the picture people see when your link is shared.</p></div>
+</section>
+<div class="grid">
+  <form id="fields" class="panel">
+    <label>Title <input id="title" maxlength="200" dir="auto" value="48 hours in Lisbon"></label>
+    <label>Description <input id="subtitle" maxlength="260" dir="auto" value="What to see first, and where to eat"></label>
+    <label>Site name <input id="site" maxlength="60" value="hello.com"></label>
+    <label>What should it look like? <input id="prompt" maxlength="400" placeholder="calm, dark green"></label>
+    <label>Topic <select id="topic"><option value="">The model decides</option></select></label>
+    <label>Size <select id="size"></select></label>
+  </form>
+  <section class="stage" aria-label="Your picture">
+    <canvas id="card" role="img" width="1200" height="630"></canvas>
+    <form id="change" class="row"><input id="words" maxlength="300" aria-label="Change it in plain words" placeholder="darker, bigger title, mountains"><button type="submit">Change</button></form>
+    <p id="status" role="status"></p>
+    <div class="row"><button id="png" type="button">Save PNG</button><button id="svg" type="button" class="plain">Save SVG</button><button id="more" type="button" class="plain">Other designs</button><button id="undo" type="button" class="plain">Undo</button></div>
+    <div id="designs" class="designs"></div>
+    <h2 class="small">What the model read</h2>
+    <dl id="reading"></dl>
+  </section>
+</div>
