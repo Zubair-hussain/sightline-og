@@ -1,0 +1,34 @@
+{
+ "topics": {
+  "software": ["software development and programming", "an app or developer tool", "how to write code in JavaScript", "website builder and web design", "API documentation", "cloud hosting and databases", "open source project on GitHub", "mobile app update release notes", "fix a computer error", "WordPress plugin", "spreadsheet tips", "computer hardware and laptops", "internet and networking"],
+  "ai": ["artificial intelligence", "machine learning model", "chatbot and large language models", "neural networks and deep learning", "AI image generator", "robots and automation", "prompt engineering", "AI assistant for work", "computer vision", "voice assistant powered by AI"],
+  "finance": ["personal finance and saving money", "stock market and investing", "bank loans and mortgages", "tax return advice", "cryptocurrency and bitcoin prices", "insurance quotes", "budgeting and debt", "interest rates and the economy", "accounting and invoices", "retirement pension planning", "credit cards"],
+  "health": ["health advice and medicine", "doctor, hospital and clinic", "symptoms and treatment of a disease", "mental health and stress", "dentist and teeth", "vitamins and nutrition for health", "pregnancy and baby health", "sleep better", "skin care treatment", "physiotherapy for back pain"],
+  "food": ["recipes and cooking", "restaurant menu", "baking bread and cakes", "coffee and tea", "healthy dinner ideas", "wine and cocktails", "pizza, pasta and burgers", "vegetarian meals", "kitchen tips for cooking", "chocolate dessert"],
+  "travel": ["travel guide and holidays", "cheap flights and airports", "hotel booking", "best beaches to visit", "things to do in a city", "road trip itinerary", "backpacking around the world", "visa and passport for tourists", "camping and hiking trips", "cruise vacation"],
+  "sport": ["football match result", "fitness workout and gym", "running a marathon", "basketball season", "cricket world cup", "tennis tournament", "yoga for beginners", "team coach and players", "cycling race", "olympic games", "boxing fight", "golf club"],
+  "education": ["school and students", "university courses and degrees", "online class to learn a skill", "teachers and lesson plans", "exam study tips", "learn a new language", "homework help", "scholarships for college", "children learning to read", "history lesson and textbooks", "books and literature"],
+  "fashion": ["fashion and clothing trends", "dresses and shoes", "beauty and makeup", "hairstyles", "jewellery and watches", "handbags from a luxury brand", "what to wear", "designer collection on the runway", "perfume", "nail art", "wedding dresses"],
+  "music": ["music album review", "concert tickets and tour dates", "guitar lessons", "song lyrics", "podcast episode", "playlist and streaming", "piano and singing", "band announces new record", "DJ and festival", "headphones and speakers", "music production"],
+  "photo": ["photography tips and cameras", "film review and movies", "television series episode", "video editing", "art gallery and painting", "illustration and drawing", "wedding photographer portfolio", "cinema trailer", "graphic design inspiration", "actors and celebrities on screen"],
+  "gaming": ["video game review", "playstation, xbox and nintendo", "esports tournament", "game walkthrough and cheats", "minecraft server", "best pc games", "board games and puzzles", "online multiplayer game patch notes", "casino and card games", "role playing game characters"],
+  "nature": ["nature and wildlife", "climate change and environment", "gardening and plants", "weather forecast", "forests, rivers and mountains", "recycling and sustainability", "renewable energy and solar panels", "farming and agriculture", "birds and insects", "ocean conservation"],
+  "science": ["space and astronomy", "scientists discover a new planet", "physics research paper", "chemistry experiment", "biology and genetics study", "NASA rocket launch", "mathematics", "archaeology and fossils", "laboratory research", "how the universe works"],
+  "home": ["home decor and interior design", "houses for sale and real estate", "furniture and sofas", "DIY home repair", "kitchen and bathroom remodel", "apartment for rent", "cleaning the house", "plumber and roofing services", "bedroom ideas", "architecture and building"],
+  "business": ["business strategy and startups", "digital marketing and SEO", "leadership and management", "jobs, careers and resumes", "sales and customers", "email marketing campaign", "company annual report", "productivity at work", "entrepreneur interview", "freelance clients", "consulting services", "advertising agency"],
+  "security": ["cybersecurity and hacking", "password and privacy protection", "data breach", "VPN and encryption", "law firm and lawyers", "court case and crime", "police investigation", "privacy policy and legal terms", "home security camera", "antivirus software", "government policy and elections"],
+  "cars": ["new car review", "electric vehicles", "used cars for sale", "motorcycles", "car repair and tyres", "formula one racing", "trucks and engines", "driving licence test", "public transport and trains", "auto parts"],
+  "pets": ["dogs and puppies", "cats and kittens", "pet food", "veterinary clinic for animals", "dog training", "adopt a pet", "aquarium fish", "horse riding", "bird cage and parrots", "best names for your puppy"],
+  "shopping": ["online shop and discounts", "black friday deals", "gift ideas", "coupon codes", "product review and best price", "free shipping on orders", "toys for children", "add to cart", "grocery store and supermarket", "sale up to 50% off", "handmade products store"]
+ },
+ "moods": {
+  "calm": ["calm, quiet and peaceful", "relaxing and gentle", "slow mindful rest", "soft and soothing", "simple and minimal"],
+  "bold": ["exciting and full of energy", "breaking news, urgent", "powerful, strong and loud", "win the race, fast", "huge announcement and launch"],
+  "premium": ["luxurious and elegant", "exclusive high-end quality", "sophisticated and expensive", "timeless craftsmanship", "award winning premium service"],
+  "playful": ["fun and playful for children", "funny jokes and games", "party and celebration", "cute and colourful", "silly and cheerful"],
+  "serious": ["serious professional report", "legal and official information", "official statistics and policy", "corporate announcement", "technical documentation"],
+  "futuristic": ["futuristic technology", "innovation and the future", "digital transformation", "space age and science fiction", "cutting-edge research"],
+  "warm": ["warm, friendly and welcoming", "family, love and friendship", "cosy home and comfort", "personal story from the heart", "community and helping others"],
+  "natural": ["natural and organic", "outdoors, green and fresh", "earth, plants and wildlife", "healthy and pure ingredients", "sustainable and eco friendly"]
+ }
+}
