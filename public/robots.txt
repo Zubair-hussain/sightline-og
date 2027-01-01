@@ -1,0 +1,6 @@
+# Crawlers only read the robots.txt at the top of a domain, so for this site the one that counts is
+# https://zubair-hussain.github.io/robots.txt. This copy is for anyone who hosts the site on its own domain.
+User-agent: *
+Allow: /
+
+Sitemap: https://zubair-hussain.github.io/sightline-og/sitemap.xml
