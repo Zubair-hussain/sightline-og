@@ -1,0 +1,20 @@
+{
+ "id": "zubairhussain786/design-an-og-image-from-a-page-title",
+ "title": "Design an OG image from a page title",
+ "code_file": "sightline-og-quick-start.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": false,
+ "enable_gpu": false,
+ "enable_internet": false,
+ "keywords": [
+  "nlp",
+  "internet"
+ ],
+ "dataset_sources": [],
+ "competition_sources": [],
+ "kernel_sources": [],
+ "model_sources": [
+  "zubairhussain786/sightline-og/other/int8/1"
+ ]
+}
