@@ -1,0 +1,22 @@
+# Sightline OG
+
+> A free OG image generator. You type a page title, a 1 MB text model picks the topic, feeling and colour, and code draws a 1200 x 630 Open Graph image with exact text. It runs in the browser, in Node.js and (the model only) in Python. Made by Zubair Hussain (https://zubairhussain.xyz) for Sightline (https://sightaud.com).
+
+Short answer on size: an og:image should be 1200 x 630 pixels, PNG or JPEG, under 5 MB. Facebook allows 8 MB and LinkedIn 5 MB.
+
+The model is not an image model: it does not paint. It found the right topic for 79.4% of 160 test titles. It reads English only.
+
+## Pages
+
+- [OG image generator](https://zubair-hussain.github.io/sightline-og/): type a title, save a PNG or SVG
+- [OG image size guide](https://zubair-hussain.github.io/sightline-og/og-image-size/): sizes and limits for Facebook, LinkedIn and X, the tags, and why a picture doesn't show
+- [OG image examples](https://zubair-hussain.github.io/sightline-og/og-image-examples/): 12 pictures with the words that made them
+- [Comparison](https://zubair-hussain.github.io/sightline-og/og-image-generator-comparison/): Sightline OG next to Bannerbear, Placid and @vercel/og, with free limits and prices
+- [How it works](https://zubair-hussain.github.io/sightline-og/how-it-works/): the model, the drawing and the limits
+- [Model card](https://zubair-hussain.github.io/sightline-og/model/): test scores and example code
+
+## Downloads
+
+- [Model on Hugging Face](https://huggingface.co/zubairH123/sightline-og), Apache 2.0
+- [Model on Kaggle](https://www.kaggle.com/models/zubairhussain786/sightline-og), Apache 2.0
+- [Code on GitHub](https://github.com/Zubair-hussain/sightline-og), MIT
